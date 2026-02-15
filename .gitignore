@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# Next.js
+app/.next/
+app/out/
+
+# Environment variables
+app/.env
+app/.env.local
+app/.env.production.local
+app/.env.development.local
+
+# Testing
+app/coverage
+
+# Production
+app/build
+
+# Misc
+.DS_Store
+*.pem
+
+# Debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# TypeScript
+app/*.tsbuildinfo
+app/next-env.d.ts
+
+# Vercel
+.vercel
+
+# Docker
+docker-compose.override.yml
